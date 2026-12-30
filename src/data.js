@@ -5,6 +5,7 @@ import contxt from './assets/Context diagram.png';
 import easy_leave from './assets/easy_leave.jpeg';
 import marz_place from "./assets/Marz'_Place.png";
 import nlp from './assets/nlp.png';
+import nextlocationfinder from './assets/nextlocationfinder.jpg';
 import philanthrolink from './assets/philanthrolink.jpg';
 
 export const profile = {
@@ -112,6 +113,7 @@ export const skills = [
 export const projects = [
   {
     title: 'NextLocationFinder',
+    image: nextlocationfinder,
     text: 'Find restaurants, cafés, parks and more near any spot in Nairobi, with filters, a synced map view and saved favourites.',
     tags: ['Next.js', 'React', 'Tailwind CSS', 'Google Maps API'],
     website: 'https://next-location-finder.vercel.app/',
