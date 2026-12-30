@@ -1,4 +1,4 @@
-import myImage from '../assets/Photo2.jpg';
+import myImage from '../assets/profile-photo.jpg';
 import resume from '../assets/Resume.pdf';
 import { profile } from '../data';
 import Socials from './Socials';
