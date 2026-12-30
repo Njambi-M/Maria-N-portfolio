@@ -39,7 +39,7 @@ export default function Projects() {
                       <a href={href} className="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
                         {p.website ? (
                           <>
-                            View website <i className="uil uil-external-link-alt" aria-hidden="true" />
+                            {p.label || 'View website'} <i className="uil uil-external-link-alt" aria-hidden="true" />
                           </>
                         ) : (
                           <>

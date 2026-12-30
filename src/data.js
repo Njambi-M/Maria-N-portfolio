@@ -108,7 +108,7 @@ export const skills = [
   },
 ];
 
-// A project with `website` links to the live site; otherwise to `repo`.
+// A project with `website` links to the live site (button text: `label`, default "View website"); otherwise to `repo`.
 // `fit: 'contain'` shows the whole image (for logos and diagrams) instead of cropping it.
 export const projects = [
   {
@@ -138,6 +138,8 @@ export const projects = [
     image: nlp,
     text: 'NLP pipelines that categorise text by topic.',
     tags: ['Python', 'NLP', 'Jupyter'],
+    website: 'https://nbviewer.org/github/Njambi-M/NLP-model/blob/main/NLP.ipynb',
+    label: 'View notebook',
     repo: 'https://github.com/Njambi-M/NLP-model',
   },
   {
