@@ -1,1 +1,4 @@
 node_modules
+
+# production build (published to gh-pages by npm run deploy)
+/build
