@@ -5,6 +5,7 @@ import contxt from './assets/Context diagram.png';
 import easy_leave from './assets/easy_leave.jpeg';
 import marz_place from "./assets/Marz'_Place.png";
 import nlp from './assets/nlp.png';
+import philanthrolink from './assets/philanthrolink.jpg';
 
 export const profile = {
   name: 'Maria Njambi Muthiore',
@@ -118,6 +119,7 @@ export const projects = [
   },
   {
     title: 'PhilanthroLink',
+    image: philanthrolink,
     text: 'Team project: a crowdfunding platform that connects donors with verified charitable causes they care about.',
     tags: ['Next.js', 'TypeScript', 'Supabase', 'Tailwind CSS'],
     repo: 'https://github.com/Njambi-M/philanthro-link',
