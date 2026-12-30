@@ -1,22 +1,26 @@
-import './App.css';
-import Contact from './components/contact/contact';
-import Header from './components/header/header';
-import Home from './components/home/home';
-import Projects from './components/projects/projects';
-import Skills from './components/skills/skills';
-import Footer from './components/footer/footer';
+import About from './components/About';
+import Contact from './components/Contact';
+import Experience from './components/Experience';
+import Footer from './components/Footer';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import Projects from './components/Projects';
+import Skills from './components/Skills';
 
-function App() {
+export default function App() {
   return (
-   <>
-  <Header/>
-  <Home/>
-  <Skills/>
-  <Projects/>
-  <Contact/>
-  <Footer/>
-  </>
+    <>
+      <a href="#main" className="skip-link">Skip to content</a>
+      <Header />
+      <main id="main">
+        <Hero />
+        <About />
+        <Experience />
+        <Skills />
+        <Projects />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   );
 }
-
-export default App;
